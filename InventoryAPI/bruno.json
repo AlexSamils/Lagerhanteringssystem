@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "InventoryAPI",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

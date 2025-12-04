@@ -1,0 +1,15 @@
+meta {
+  name: Hämta alla produkter
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://localhost:3000/products
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
